@@ -31,7 +31,7 @@ and any custom domain, and redirects HTTP → HTTPS. The site also sends HSTS.
 
 | Variable | Purpose |
 |---|---|
-| `NEXT_PUBLIC_SITE_URL` | Canonical origin for OG tags, the canonical link and `sitemap.xml`. Defaults to `https://omdesai.vercel.app`. Set it in Vercel → Settings → Environment Variables once a custom domain is attached. |
+| `NEXT_PUBLIC_SITE_URL` | Canonical origin for OG tags, the canonical link and `sitemap.xml`. Defaults to `https://om-desai.com`. Set it in Vercel → Settings → Environment Variables when hosting on another domain. |
 
 A public URL, not a secret. There are **no secrets in this project** — nothing
 here talks to a third-party API. `.env*` is gitignored if you ever add one.
