@@ -3,7 +3,7 @@ import { nav, site } from "@/lib/site";
 /**
  * Minimal light header. Sticky with a translucent background and a hairline
  * rule — no scroll listener, so no JS ships for it. Below `sm` the anchors are
- * hidden and the résumé button stays, which avoids a hamburger for five links.
+ * hidden and the résumé button stays.
  */
 export default function Header() {
   return (
@@ -13,7 +13,7 @@ export default function Header() {
           {site.name}
         </a>
 
-        <nav aria-label="Sections" className="hidden items-center gap-7 sm:flex">
+        <nav aria-label="Sections" className="hidden items-center gap-3 sm:flex md:gap-7">
           {nav.map((item) => (
             <a
               key={item.href}
