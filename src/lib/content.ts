@@ -7,6 +7,34 @@
  * reaching for a number.
  */
 
+export const certifications = [
+  {
+    issuer: "OpenAI Academy",
+    title: "Design and Build Agentic Systems",
+    issued: "November 2026",
+    dateTime: "2026-11",
+    credentialId: "201960024",
+    image: {
+      src: "/certifications/openai-academy-badge.png",
+      width: 400,
+      height: 400,
+    },
+  },
+  {
+    issuer: "Anthropic — Claude Academy",
+    title: "Introduction to Model Context Protocol",
+    issued: "November 26, 2026",
+    dateTime: "2026-11-26",
+    certificate: "/certifications/claude-introduction-to-mcp.pdf",
+    verification: "https://academy.claude.com/verify/e68109a1f9755e2d3801994f62b44cac",
+    image: {
+      src: "/certifications/claude-introduction-to-mcp.png",
+      width: 1200,
+      height: 879,
+    },
+  },
+];
+
 export type RoleStatus = "upcoming" | "current" | "past";
 
 export type Role = {
