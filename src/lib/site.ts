@@ -7,11 +7,10 @@ export const site = {
   name: "Om Desai",
   role: "Computer Science student · CSU Dominguez Hills",
   /**
-   * Used for canonical URLs, sitemap and OG tags. Override in Vercel with
-   * NEXT_PUBLIC_SITE_URL once a custom domain is attached. No secret value —
-   * a public origin is safe to expose to the client.
+   * Public origin for canonical URLs, the sitemap and link previews.
+   * Override with NEXT_PUBLIC_SITE_URL when hosting on another domain.
    */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://omdesai.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://om-desai.com",
   email: "odesai2@toromail.csudh.edu",
   location: "Los Angeles, CA",
   title: "Om Desai — Computer Science student, CSU Dominguez Hills",
